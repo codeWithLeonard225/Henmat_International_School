@@ -1,0 +1,25 @@
+
+{
+  "name": "Henmat International School",
+  "short_name": "Henmat",
+  "description": "Passion Drives Greatness",
+  "icons": [
+    {
+      "src": "/icons/henmat-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/henmat-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#171F9B",
+  "color_scheme": "light"
+}
