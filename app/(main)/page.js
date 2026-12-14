@@ -64,15 +64,15 @@ const LEADERS = [
     ],
   },
   {
-    id: "principal",
-    tabLabel: "The Principal",
+    id: "supervisor",
+    tabLabel: "The supervisor",
     badge: "Academic Leadership",
-    heading: "Message from the Principal",
+    heading: "Message from the supervisor",
     image: "/images/principal.jpg",
-    imageAlt: "Principal of Henmat International School",
+    imageAlt: "supervisor of Henmat International School",
     floatTitle: "Academic Rigor",
     floatSubtitle: "NPSE • BECE • WASSCE Readiness",
-    signature: "The Principal",
+    signature: "The supervisor",
     role: "Henmat International School",
     paragraphs: [
       "Welcome to Henmat International School, where we foster focused learning, strong conduct, and a supportive classroom culture across every grade.",
@@ -133,7 +133,7 @@ export default function HomePage() {
           className="absolute inset-0 will-change-transform"
         >
           <Image
-            src="/images/henmat-students.jpg"
+            src="/images/henmat-school-group.jpeg"
             alt="Students of Henmat International School"
             fill
             priority
@@ -301,7 +301,7 @@ export default function HomePage() {
             className="relative h-[350px] md:h-[450px] rounded-2xl overflow-hidden shadow-xl group"
           >
             <Image
-              src="/images/henmat-school-group.jpg"
+              src="/images/henmat-students.jpg"
               alt="Henmat International School students and teacher"
               fill
               className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -638,7 +638,7 @@ export default function HomePage() {
             className="relative h-[400px] md:h-[500px] rounded-2xl overflow-hidden shadow-2xl"
           >
             <Image
-              src="/images/henmat-students.jpg"
+              src="/images/henmat-students.jpeg"
               alt="Students of Henmat International School"
               fill
               className="object-cover"
@@ -706,7 +706,7 @@ export default function HomePage() {
               className="relative h-[300px] md:h-[380px] rounded-2xl overflow-hidden group shadow-lg"
             >
               <Image
-                src="/images/henmat-school-group.jpg"
+                src="/images/henmat-teaching-learning.jpeg"
                 alt="Henmat students and teacher"
                 fill
                 className="object-cover group-hover:scale-105 transition duration-500"

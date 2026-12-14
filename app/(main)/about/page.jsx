@@ -151,6 +151,13 @@ const STAFF_MEMBERS = [
 
 const ACADEMIC_LEVELS = [
   {
+    stage: "Early Years",
+    title: "Daycare & Elementary (Nursery 1 – 3)",
+    exam: "Early Childhood Development",
+    description:
+      "Nurturing early social skills, play-based discovery, phonics, and basic counting in a safe, caring environment.",
+  },
+  {
     stage: "Foundation Stage",
     title: "Primary School (Classes 1 – 6)",
     exam: "NPSE Preparation",
